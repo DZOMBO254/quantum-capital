@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Quantum Capital Properties</title>
+
+<meta name="description"
+      content="Quantum Capital Properties offers premium real estate investment opportunities, residential properties and coastal land in Kenya.">
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+<nav class="navbar">
+    <div class="nav-container">
+
+        <a href="/" class="logo">
+    <img src="{{ url_for('static', filename='images/logo.jpeg') }}"
+         alt="Quantum Capital Properties Logo">
+</a>
+
+        <div class="nav-links">
+            <a href="/">Home</a>
+           <a href="/#about">About</a>
+            <a href="/#properties">Properties</a>
+<a href="/#contact">Contact</a>
+        </div>
+
+    </div>
+</nav>
+<section class="hero">
+
+    <div class="hero-content">
+
+        <p class="eyebrow">
+            QUANTUM CAPITAL PROPERTIES
+        </p>
+
+        <h1>
+            Invest Smart.<br>
+            Own More.
+        </h1>
+
+        <p>
+            Discover carefully selected real estate
+            opportunities designed to build lasting wealth.
+        </p>
+
+        <a href="#properties" class="btn">
+            Explore Properties
+        </a>
+
+    </div>
+
+</section>
+<section id="properties" class="properties">
+
+    <div class="section-heading">
+
+        <p class="eyebrow">
+            OUR PORTFOLIO
+        </p>
+
+        <h2>
+            Featured Properties
+        </h2>
+
+       <p>
+    Explore premium properties and carefully selected
+    investment opportunities across Kenya.
+</p>
+
+    
+    </div>
+
+    <div class="property-grid">
+<div class="property-card" onclick="window.location.href='/diamond-bay'">
+
+    <div class="property-image">
+        <img
+            src="{{ url_for('static', filename='images/diamond-bay.jpg') }}"
+            alt="Diamond Bay Residence">
+    </div>
+
+    <div class="property-info">
+
+        <span>APARTMENT</span>
+
+        <h3>Diamond Bay Residence</h3>
+
+        <p>Westlands, Nairobi</p>
+
+             <h4>From KSh 9.34M</h4>
+
+        <a href="/diamond-bay" class="card-btn">
+            View Property
+        </a>
+    </div>
+</div>
+
+        <div class="property-card" onclick="window.location.href='/kikambala'">
+
+            <div class="property-image">
+                <img
+                    src="{{ url_for('static', filename='images/kikambala.jpg') }}"
+                    alt="Kikambala Beach Land">
+            </div>
+
+            <div class="property-info">
+
+                <span>BEACH LAND</span>
+
+                <h3>Kikambala Beach Land</h3>
+
+                <p>Kilifi, Kenya</p>
+
+                <h4>Prime Investment Opportunity</h4>
+
+<a href="/kikambala" class="card-btn">
+    View Property
+</a>
+
+            </div>
+
+        </div>        
+<div class="property-card" onclick="window.location.href='/bofa'">
+
+            <div class="property-image">
+                <img
+                    src="{{ url_for('static', filename='images/bofa.jpg') }}"
+                    alt="Bofa Beach Property">
+            </div>
+
+            <div class="property-info">
+
+                <span>LAND</span>
+
+                <h3>Bofa Beach Property</h3>
+
+                <p>Kilifi, Kenya</p>
+
+               <h4>Premium Coastal Investment</h4>
+
+<a href="/bofa" class="card-btn">
+    View Property
+</a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+</section>
+
+
+<section id="about" class="about">
+
+    <div class="section-heading">
+
+        <p class="eyebrow">
+            WHO WE ARE
+        </p>
+
+        <h2>
+            Building Wealth Through Real Estate.
+        </h2>
+
+       <p>
+    Quantum Capital Properties connects investors,
+    homeowners and businesses with premium real estate
+    opportunities carefully selected for long-term value.
+</p>
+
+    </div>
+
+</section>
+<section id="contact" class="contact">
+
+    <div class="section-heading">
+
+        <p class="eyebrow">
+            GET IN TOUCH
+        </p>
+
+        <h2>
+            Let's Talk About Your Next Investment.
+        </h2>
+
+        <p>
+            Have a question or looking for the right
+            property opportunity? Get in touch with our team.
+        </p>
+
+  <a href="https://wa.me/254799682246?text=Hello%20Quantum%20Capital%20Properties%2C%20I%20am%20interested%20in%20your%20investment%20opportunities." class="btn">
+    Contact Us on WhatsApp
+</a>
+
+<a href="tel:+254799682246" class="btn btn-call">
+    Call Us
+</a>
+    </div>
+
+</section>
+<footer class="footer">
+
+    <p>
+        © 2026 Quantum Capital Properties. All rights reserved.
+    </p>
+
+</footer>
+</body>
+</html>

@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Quantum Capital Properties</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav class="navbar">
+    <div class="nav-container">
+
+       
+
+<!-- HERO -->
+<section id="home" class="hero">
+
+    <div class="hero-content">
+
+        <p class="eyebrow">
+            REAL ESTATE • INVESTMENT • OPPORTUNITY
+        </p>
+
+        <h1>
+            Invest Smart.<br>
+            Own More.
+        </h1>
+
+        <p>
+            Discover exceptional property opportunities across Kenya
+            with Quantum Capital Properties.
+        </p>
+
+        <div class="buttons">
+
+            <a href="#properties" class="btn primary">
+                Explore Properties
+            </a>
+
+            <a href="#contact" class="btn secondary">
+                Contact Us
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PROPERTIES -->
+<section id="properties" class="properties">
+
+    <div class="section-heading">
+
+        <p class="eyebrow">
+            OUR PORTFOLIO
+        </p>
+
+        <h2>
+            Featured Properties
+        </h2>
+
+        <p>
+            Explore selected investment opportunities from our portfolio.
+        </p>
+
+    </div>
+
+
+    <div class="property-grid">
+
+
+        <!-- DIAMOND BAY -->
+     
+        <div class="property-card" onclick="window.location.href='/diamond-bay'">
+             
+
+            <div class="property-image">
+
+                <img
+                    src="{{ url_for('static', filename='images/diamond-bay.jpg') }}"
+                    alt="Diamond Bay Residence">
+
+            </div>
+
+            <div class="property-info">
+
+                <span>
+                    APARTMENT
+                </span>
+
+                <h3>
+                    Diamond Bay Residence
+                </h3>
+
+                <p>
+                    Westlands, Nairobi
+                </p>
+
+                <h4>
+                    From KSh 9.34M
+                </h4>
+
+            </div>
+
+        </div>
+
+
+        <!-- KIKAMBALA -->
+
+        <div class="property-card" onclick="window.location.href='/kikambala'">
+
+            <div class="property-image">
+
+                <img
+                    src="{{ url_for('static', filename='images/kikambala.jpg') }}"
+                    alt="Kikambala Beach Land">
+
+            </div>
+
+            <div class="property-info">
+
+                <span>
+                    BEACH LAND
+                </span>
+
+                <h3>
+                    Kikambala Beach Land
+                </h3>
+
+                <p>
+                    Kilifi, Kenya
+                </p>
+
+                <h4>
+                    Prime Investment Opportunity
+                </h4>
+
+            </div>
+
+        </div>
+
+
+        <!-- BOFA -->
+
+       <div class="property-card" onclick="window.location.href='/bofa'">
+            <div class="property-image">
+
+                <img
+                    src="{{ url_for('static', filename='images/bofa.jpg') }}"
+                    alt="Bofa Beach Property">
+
+            </div>
+
+            <div class="property-info">
+
+                <span>
+                    LAND
+                </span>
+
+                <h3>
+                    Bofa Beach Property
+                </h3>
+
+                <p>
+                    Kilifi, Kenya
+                </p>
+
+                <h4>
+                    Premium Coastal Investment
+                </h4>
+
+                      </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="about" class="about">
+    <div>
+
+        <p class="eyebrow">
+            WHO WE ARE
+        </p>
+
+        <h2>
+            Building Wealth Through Real Estate.
+        </h2>
+
+        <p>
+            Quantum Capital Properties connects investors,
+            homeowners and businesses with carefully selected
+            real estate opportunities.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- SERVICES -->
+<section id="services" class="services">
+
+    <div class="section-heading">
+
+        <p class="eyebrow">
+            WHAT WE DO
+        </p>
+
+        <h2>
+            Our Services
+        </h2>
+
+        <p>
+            Professional real estate solutions designed to help
+            you invest, buy and sell with confidence.
+        </p>
+
+    </div>
+
+
+    <div class="services-grid">
+
+
+        <div class="service-card">
+
+            <h3>
+                Property Sales
+            </h3>
+
+            <p>
+                Find the right residential, commercial and land
+                investment opportunities.
+            </p>
+
+        </div>
+
+
+        <div class="service-card">
+
+            <h3>
+                Property Marketing
+            </h3>
+
+            <p>
+                We connect property owners with qualified buyers
+                and investors.
+            </p>
+
+        </div>
+
+
+        <div class="service-card">
+
+            <h3>
+                Real Estate Investment
+            </h3>
+
+            <p>
+                Identify opportunities designed for long-term
+                wealth creation and growth.
+            </p>
+
+        </div>
+
+
+        <div class="service-card">
+
+            <h3>
+                Property Advisory
+            </h3>
+
+            <p>
+                Professional guidance to help you make informed
+                real estate decisions.
+            </p>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+
+    <p class="eyebrow">
+        LET'S TALK
+    </p>
+
+    <h2>
+        Ready to invest?
+    </h2>
+
+    <p>
+        Talk to our team about your next property investment.
+    </p>
+
+    <a
+        href="https://wa.me/254799682246?text=Hello%20Quantum%20Capital%20Properties%2C%20I%20would%20like%20to%20inquire%20about%20your%20properties."
+        class="btn primary"
+        target="_blank">
+
+        Contact Quantum Capital
+
+    </a>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+
+    <h3>
+        QUANTUM CAPITAL PROPERTIES
+    </h3>
+
+    <p>
+        Invest Smart. Own More.
+    </p>
+
+    <p>
+        © 2026 Quantum Capital Properties.
+        All rights reserved.
+    </p>
+
+</footer>
+
+
+</body>
+</html>

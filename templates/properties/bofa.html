@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bofa Beach Property | Quantum Capital Properties</title>
+<meta name="description"
+      content="Bofa beach property in Kilifi, Kenya — premium coastal land offering an excellent opportunity for development and long-term real estate investment.">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<nav class="navbar">
+
+    <div class="nav-container">
+
+        <a href="/" class="logo">
+    <img src="{{ url_for('static', filename='images/logo.jpeg') }}"
+         alt="Quantum Capital Properties Logo">
+</a>
+
+        <div class="nav-links">
+
+            <a href="/">Home</a>
+            <a href="/#properties">Properties</a>
+            <a href="/#about">About</a>
+            <a href="/#services">Services</a>
+            <a href="/#contact">Contact</a>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+<section class="property-detail">
+
+    <div class="property-detail-image">
+
+        <img
+            src="{{ url_for('static', filename='images/bofa.jpg') }}"
+            alt="Bofa Beach Property">
+
+    </div>
+
+
+    <div class="property-detail-content">
+
+        <p class="eyebrow">
+            BEACH LAND • BOFA, KILIFI
+        </p>
+
+        <h1>
+            Bofa Beach Property
+        </h1>
+
+        <h2>
+            KSh 15M Per Acre
+        </h2>
+
+        <p>
+            A prime coastal land investment opportunity in Bofa,
+            Kilifi, offering excellent potential for residential,
+            hospitality and other coastal development.
+        </p>
+
+
+        <div class="property-features">
+
+            <div>
+                <strong>5</strong>
+                <span>Acres</span>
+            </div>
+
+            <div>
+                <strong>Freehold</strong>
+                <span>Title</span>
+            </div>
+
+            <div>
+                <strong>2</strong>
+                <span>Acres Available</span>
+            </div>
+
+        </div>
+
+
+        <h3>
+            Property Highlights
+        </h3>
+
+        <p>
+            The property is located in the second row from the beach,
+            with road access through a murram road connecting to the
+            tarmac road.
+        </p>
+
+        <p>
+            Water and electricity are available, with water connected
+            through KIMAWASCO.
+        </p>
+
+
+        <h3>
+            Nearby
+        </h3>
+
+        <p>
+            Silver Palm Beach Resort is approximately 2 km away,
+            adding to the area's established coastal tourism appeal.
+        </p>
+
+
+        <h3>
+            Ideal For
+        </h3>
+
+        <p>
+            Beach homes, holiday apartments, hospitality development,
+            residential development and long-term coastal investment.
+        </p>
+
+
+        <div class="inquiry-box">
+
+    <h3>Interested in Bofa Beach Property?</h3>
+
+    <p>Send us your details and our team will get back to you.</p>
+
+    <form action="/inquiry" method="POST">
+
+        <input
+            type="hidden"
+            name="property"
+            value="Bofa Beach Property">
+
+        <input
+            type="text"
+            name="name"
+            placeholder="Your Name"
+            required>
+
+        <input
+            type="tel"
+            name="phone"
+            placeholder="Phone Number"
+            required>
+
+        <input
+            type="email"
+            name="email"
+            placeholder="Email Address"
+            required>
+
+        <textarea
+            name="message"
+            placeholder="Tell us what you would like to know..."
+            rows="5"
+            required></textarea>
+
+        <button type="submit" class="btn primary">
+            Send Inquiry
+        </button>
+   </form>
+
+<a
+    href="https://wa.me/254799682246?text=Hello%20Quantum%20Capital%20Properties%2C%20I%20am%20interested%20in%20Bofa%20Beach%20Property."
+    class="btn secondary"
+    target="_blank">
+
+    Chat on WhatsApp
+
+</a>
+
+</div>
+
+<a href="/" class="btn secondary">
+    ← Back to Properties
+</a>
+
+</div>
+</section>
+
+
+<footer>
+
+    <h3>
+        QUANTUM CAPITAL PROPERTIES
+    </h3>
+
+    <p>
+        Invest Smart. Own More.
+    </p>
+
+    <p>
+        © 2026 Quantum Capital Properties.
+        All rights reserved.
+    </p>
+
+</footer>
+
+
+</body>
+</html>

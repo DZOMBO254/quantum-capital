@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Diamond Bay Residence | Quantum Capital Properties</title>
+
+<meta name="description"
+      content="Diamond Bay Residence in Westlands, Nairobi — premium 1–2 bedroom apartments from KSh 9.34M with attractive investment potential.">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="nav-container">
+
+        <a href="/" class="logo">
+    <img src="{{ url_for('static', filename='images/logo.jpeg') }}"
+         alt="Quantum Capital Properties Logo">
+</a>
+
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/#properties">Properties</a>
+            <a href="/#about">About</a>
+            <a href="/#services">Services</a>
+            <a href="/#contact">Contact</a>
+        </div>
+
+    </div>
+</nav>
+
+
+<section class="property-detail">
+
+    <div class="property-detail-image">
+        <img src="{{ url_for('static', filename='images/diamond-bay.jpg') }}"
+             alt="Diamond Bay Residence">
+    </div>
+
+    <div class="property-detail-content">
+
+        <p class="eyebrow">APARTMENT • WESTLANDS, NAIROBI</p>
+
+        <h1>Diamond Bay Residence</h1>
+
+        <h2>From KSh 9.34M</h2>
+
+        <p>
+            Discover premium residential living at Diamond Bay Residence,
+            strategically located in Westlands, Nairobi.
+        </p>
+
+        <div class="property-features">
+
+            <div>
+                <strong>1–2</strong>
+                <span>Bedrooms</span>
+            </div>
+
+            <div>
+                <strong>59+</strong>
+                <span>Square Metres</span>
+            </div>
+
+            <div>
+                <strong>14%</strong>
+                <span>Potential ROI</span>
+            </div>
+
+        </div>
+
+        <h3>Why Invest?</h3>
+
+        <p>
+            Diamond Bay Residence offers an attractive opportunity for
+            homeowners and investors seeking a prime Nairobi location,
+            strong rental demand and long-term property appreciation.
+        </p>
+
+        <div class="inquiry-box">
+
+    <h3>Interested in Diamond Bay Residence?</h3>
+
+    <p>Send us your details and our team will get back to you.</p>
+
+    <form action="/inquiry" method="POST">
+
+        <input
+            type="hidden"
+            name="property"
+            value="Diamond Bay Residence">
+
+        <input
+            type="text"
+            name="name"
+            placeholder="Your Name"
+            required>
+
+        <input
+            type="tel"
+            name="phone"
+            placeholder="Phone Number"
+            required>
+
+        <input
+            type="email"
+            name="email"
+            placeholder="Email Address"
+            required>
+
+        <textarea
+            name="message"
+            placeholder="Tell us what you would like to know..."
+            rows="5"
+            required></textarea>
+
+        <button type="submit" class="btn primary">
+            Send Inquiry
+        </button>
+    </form>
+
+<a
+    href="https://wa.me/254799682246?text=Hello%20Quantum%20Capital%20Properties%2C%20I%20am%20interested%20in%20Diamond%20Bay%20Residence."
+    class="btn secondary"
+    target="_blank">
+
+    Chat on WhatsApp
+
+</a>
+
+</div>
+
+        <a href="/" class="btn secondary">
+            ← Back to Properties
+        </a>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <h3>QUANTUM CAPITAL PROPERTIES</h3>
+
+    <p>Invest Smart. Own More.</p>
+
+    <p>© 2026 Quantum Capital Properties. All rights reserved.</p>
+
+</footer>
+
+</body>
+</html>
