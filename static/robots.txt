@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://quantum-capital-rvha.onrender.com/sitemap.xml
